@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ই-কমার্স পেজ</title>
+    <link rel="stylesheet" href="ecomas.css">
+</head>
+<body>
+    <header>
+        <h1>ই-কমার্স</h1>
+        <nav>
+            <ul class="menu">
+                <li><a href="#home">হোম</a></li>
+                <li><a href="#products">পণ্য</a></li>
+                <li><a href="#about">আমাদের সম্পর্কে</a></li>
+                <li><a href="#contact">যোগাযোগ</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="post">
+            <h2>নতুন পণ্য পোস্ট করুন</h2>
+            <form class="post-form">
+                <label for="product-name">পণ্যের নাম:</label>
+                <input type="text" id="product-name" name="product-name" required>
+                <label for="product-desc">বর্ণনা:</label>
+                <textarea id="product-desc" name="product-desc" required></textarea>
+                <label for="product-price">মূল্য:</label>
+                <input type="number" id="product-price" name="product-price" required>
+                <button type="submit">পোস্ট করুন</button>
+            </form>
+        </section>
+        <section id="products">
+            <h2>পণ্যসমূহ</h2>
+            <div class="product-list">
+                <div class="product">
+                    <h3>পণ্য ১</h3>
+                    <p>বর্ণনা: দারুণ মানের পণ্য।</p>
+                    <p>মূল্য: ৫০০ টাকা</p>
+                </div>
+                <div class="product">
+                    <h3>পণ্য ২</h3>
+                    <p>বর্ণনা: সাশ্রয়ী দামে সেরা পণ্য।</p>
+                    <p>মূল্য: ৭৫০ টাকা</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; ২০২৫ ই-কমার্স. সর্বস্বত্ব সংরক্ষিত।</p>
+    </footer>
+</body>
+</html>
